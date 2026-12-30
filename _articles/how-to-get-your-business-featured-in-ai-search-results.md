@@ -17,7 +17,7 @@ Usually because it found nothing to repeat. The price is in a picture, the openi
 - A page for each question customers keep asking, with the answer in the first two lines.
 - Your name, address and hours, written the same way as in your other profiles.
 
-Then make sure search engines can read those pages. Google's own [guide to its AI features](https://developers.google.com/search/docs/appearance/ai-features) says a page has to be indexed before it can appear there.
+Then make sure search engines can read those pages. Google's own [guide to its AI features](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) says a page has to be indexed before it can appear there.
 
 ## Where else does AI look?
 
