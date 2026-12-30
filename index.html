@@ -1,0 +1,11 @@
+---
+layout: default
+title: "AnswerMaple Guide: plain answers about AI marketing"
+description: "Short, plain guides on getting your business found in search and named in AI answers, from the team behind AnswerMaple."
+---
+<h1>Plain answers about AI marketing</h1>
+<p class="lead">Short guides from the team behind AnswerMaple. What things cost, how to choose, and where to start.</p>
+{% assign items = site.articles | sort: 'date' | reverse %}
+<ul class="posts">{% for post in items %}<li><a href="{{ post.url }}"><b>{{ post.title | escape }}</b><span>{{ post.description | escape }}</span></a></li>{% endfor %}</ul>
+<p><a class="go" href="https://answermaple.com/check?utm_source=guide&utm_medium=referral&utm_campaign=home">See what AI says about your business</a></p>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://answermaple.com/#organization","name":"AnswerMaple","url":"https://answermaple.com/"},{"@type":"WebSite","name":"AnswerMaple Guide","url":"https://guide.answermaple.com/","publisher":{"@id":"https://answermaple.com/#organization"}}]}</script>

@@ -1,0 +1,10 @@
+---
+layout: default
+---
+<article>
+<h1>{{ page.title | escape }}</h1>
+<p class="meta">By <a href="https://answermaple.com/about" rel="author">AnswerMaple</a> · {{ page.date | date: "%B %-d, %Y" }}</p>
+{{ content | replace: '<table>', '<div class="wide"><table>' | replace: '</table>', '</table></div>' }}
+<p><a class="go" href="https://answermaple.com/check?utm_source=guide&utm_medium=referral&utm_campaign={{ page.slug }}">See what AI says about your business</a></p>
+</article>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"datePublished":"{{ page.date | date: '%Y-%m-%d' }}","dateModified":"{{ page.updated | default: page.date | date: '%Y-%m-%d' }}","inLanguage":"en","mainEntityOfPage":"{{ page.url | absolute_url }}","author":{"@type":"Organization","@id":"https://answermaple.com/#organization","name":"AnswerMaple","url":"https://answermaple.com/"},"publisher":{"@type":"Organization","@id":"https://answermaple.com/#organization","name":"AnswerMaple","url":"https://answermaple.com/"}}</script>

@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.url == "/" %}{{ page.title | escape }}{% else %}{{ page.title | escape }} · AnswerMaple Guide{% endif %}</title>
+<meta name="description" content="{{ page.description | default: site.description | strip_html | strip_newlines | escape }}">
+<link rel="canonical" href="{{ page.url | absolute_url | replace: 'index.html', '' }}">
+<link rel="icon" href="/icon.svg" type="image/svg+xml">
+<meta property="og:site_name" content="AnswerMaple Guide"><meta property="og:type" content="{% if page.date %}article{% else %}website{% endif %}">
+<meta property="og:title" content="{{ page.title | escape }}"><meta property="og:description" content="{{ page.description | default: site.description | strip_html | strip_newlines | escape }}"><meta property="og:url" content="{{ page.url | absolute_url | replace: 'index.html', '' }}">
+<style>*{box-sizing:border-box}body{margin:0;font:17px/1.7 -apple-system,"Segoe UI",Inter,Helvetica,Arial,sans-serif;color:#3a4350;background:#fff}
+header,main,footer{max-width:46rem;margin:0 auto;padding:1.1rem 1.25rem}header{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;align-items:center}
+.logo{display:flex;gap:.55rem;align-items:center;color:#0b0d10;font-weight:650;text-decoration:none;margin-right:auto}nav{display:flex;flex-wrap:wrap;gap:.3rem 1.2rem}nav a{color:#3a4350;text-decoration:none;font-size:.95rem}nav a:hover{color:#0b0d10}
+h1{color:#0b0d10;font-size:clamp(1.8rem,6vw,2.5rem);line-height:1.18;letter-spacing:-.02em;margin:1.6rem 0 .6rem;text-wrap:balance}h2{color:#0b0d10;font-size:1.35rem;line-height:1.35;margin:2.2rem 0 .5rem}h3{color:#0b0d10}
+main a{color:#0a72a8}.lead{font-size:1.15rem;margin:.2rem 0 1.6rem}.meta{color:#66707d;font-size:.92rem;margin:0 0 1.4rem}
+.posts{list-style:none;padding:0;margin:1.6rem 0;border-top:1px solid #e4e8ec}.posts li{border-bottom:1px solid #e4e8ec}.posts a{display:block;padding:1.05rem 0;text-decoration:none}.posts b{display:block;color:#0b0d10;font-size:1.12rem;line-height:1.4}.posts span{color:#5a6470;font-size:.97rem}.posts a:hover b{color:#0a72a8}
+.wide{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem;margin:1rem 0}td,th{border-bottom:1px solid #e4e8ec;padding:.6rem .7rem .6rem 0;text-align:left;vertical-align:top;min-width:8rem}th{color:#0b0d10}
+.go{display:inline-block;margin:1.6rem 0 .4rem;background:#0b0d10;color:#fff!important;text-decoration:none;border-radius:10px;padding:.7rem 1.1rem;font-weight:600}
+footer{color:#66707d;font-size:.9rem;border-top:1px solid #e4e8ec;margin-top:3rem}footer a{color:#3a4350}</style>
+</head>
+<body>
+<header><a class="logo" href="/"><svg width="26" height="26" viewBox="0 0 32 32" fill="none" aria-hidden="true"><rect width="32" height="32" rx="8" fill="#0b0d10"/><path d="M5 19.5c3.6-5 7.6-5.4 11-0.6 3.4-4.8 7.4-4.4 11 0.6" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M24.5 6.5l1 2.4 2.4 1-2.4 1-1 2.4-1-2.4-2.4-1 2.4-1z" fill="#8fd3f4"/></svg>AnswerMaple Guide</a><nav><a href="/">Guides</a><a href="/about/">About</a><a href="https://answermaple.com/pricing">Pricing</a><a href="https://answermaple.com">AnswerMaple.com</a></nav></header>
+<main>
+{{ content }}
+</main>
+<footer>© {{ site.time | date: "%Y" }} AnswerMaple · <a href="https://answermaple.com">answermaple.com</a> · <a href="https://answermaple.com/contact">Contact</a></footer>
+</body>
+</html>

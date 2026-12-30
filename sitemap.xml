@@ -1,0 +1,7 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://guide.answermaple.com/</loc></url><url><loc>https://guide.answermaple.com/about/</loc></url>
+{% for post in site.articles %}<url><loc>https://guide.answermaple.com{{ post.url }}</loc><lastmod>{{ post.updated | default: post.date | date: "%Y-%m-%d" }}</lastmod></url>
+{% endfor %}</urlset>

@@ -1,0 +1,19 @@
+title: "AnswerMaple"
+description: "An AI marketing team for sellers, founders, independent teams, side hustlers and companies: it checks how ChatGPT, Gemini, Perplexity and Google AI answer your buyers, plans what to write, writes a version for each platform, publishes it, and checks the same questions again."
+lang: "en"
+url: "https://guide.answermaple.com"
+baseurl: ""
+markdown: kramdown
+kramdown:
+  input: GFM
+collections:
+  articles:
+    output: true
+    permalink: /posts/:slug/
+defaults:
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+exclude: [Gemfile, Gemfile.lock, README.md, vendor]
